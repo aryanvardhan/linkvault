@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f172a;
+  background: radial-gradient(circle at 15% 15%, #d9f99d 0%, #f0fdfa 30%, #e0f2fe 100%);
+}
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", ui-sans-serif, system-ui;
+  min-height: 100vh;
+}
+
+.card {
+  @apply rounded-2xl bg-white/85 shadow-lg backdrop-blur-sm border border-white;
+}
+
+.btn-primary {
+  @apply rounded-xl bg-wave px-4 py-2 text-white font-semibold hover:bg-sky-600 transition;
+}
+
+.btn-secondary {
+  @apply rounded-xl border border-ink/20 px-4 py-2 text-ink font-semibold hover:bg-ink/5 transition;
+}
+
+.input {
+  @apply w-full rounded-xl border border-mist px-3 py-2 text-ink outline-none focus:border-wave focus:ring-2 focus:ring-wave/20;
+}
