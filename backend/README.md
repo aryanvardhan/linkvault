@@ -1,13 +1,13 @@
-# LinkVault Backend
+LinkVault Backend
 
 Express + SQLite backend for secure text/file link sharing.
 
-## Run
+Run
 
-1. `cp .env.example .env`
+1. `cp .env.sample .env`
 2. `npm install`
 3. `npm run dev`
 
-## API Base
+API Base
 
 `http://localhost:4000`
